@@ -45,7 +45,7 @@ export default function MovieDetails() {
   useEffect(() => {
     async function fetchMovieDetails() {
       const response = await fetch(
-        `http://www.omdbapi.com/?i=${movieId}&apikey=7035c60c`
+        `https://www.omdbapi.com/?i=${movieId}&apikey=7035c60c`
       )
       const data = await response.json()
       console.log(data)
