@@ -28,6 +28,7 @@ const MovieDetails = dynamic(
   options
 )
 const NotFound = dynamic(() => import('@/routes/pages/NotFound'), options)
+const Todos = dynamic(() => import('@/routes/pages/Todos'), options)
 
 const router = createBrowserRouter([
   {
@@ -70,6 +71,10 @@ const router = createBrowserRouter([
             element: <MovieDetails />
           }
         ]
+      },
+      {
+        path: '/todos',
+        element: <Todos />
       },
       {
         // 순서대로 확인하기 때문에, 가장 마지막에 notfound를 넣어준다.

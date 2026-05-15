@@ -4,7 +4,8 @@ const navitgations = [
   { to: '/', label: 'Home' },
   { to: '/about', label: 'About' },
   { to: '/signin', label: 'SignIn' },
-  { to: '/movies', label: 'Movies' }
+  { to: '/movies', label: 'Movies' },
+  { to: '/todos', label: 'Todos' }
 ]
 export default function Header() {
   return (
